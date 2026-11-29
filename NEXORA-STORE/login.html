@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d20">
+  <title>Masuk | NEXORA STORE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+  <main class="login-wrap">
+    <a class="brand login-brand" href="index.html">
+      <span class="brand-mark">N</span>
+      <span>NEXORA <small>STORE</small></span>
+    </a>
+
+    <section class="login-card">
+      <span class="eyebrow">WELCOME TO NEXORA</span>
+      <h1>Selamat datang.</h1>
+      <p>Masukkan Gmail dan Sandi untuk melanjutkan ke NEXORA STORE.</p>
+
+      <form id="loginForm">
+        <label for="email">Alamat Gmail</label>
+        <input id="email" name="email" type="email" placeholder="masukkan Gmail" autocomplete="email" required>
+
+       <label for="kode">Sandi</label>
+<input id="kode" name="kode" type="text"
+  placeholder="Masukkan Sandi"
+  autocomplete="off" required>
+
+        <button class="primary-btn full-btn" type="submit">Masuk ke NEXORA <span>→</span></button>
+      </form>
+
+      <p class="form-note">Wajib diisi semua kolom Gmail dan Sandi.</p>
+      <div id="loginMessage" class="form-message" aria-live="polite"></div>
+    </section>
+
+    <a class="back-link" href="index.html">← Kembali ke beranda</a>
+  </main>
+  <script src="config.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>

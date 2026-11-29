@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10172b">
+  <title>NEXORA STORE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><img src="N (1).png" class="brand-mark" alt="NEXORA">><span>NEXORA <small>STORE</small></span></a>
+    <nav><a class="active" href="index.html">Beranda</a><a href="#kategori">Kategori</a><a href="#tentang">Tentang</a></nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">YOUR DIGITAL DESTINATION</span>
+        <h1>Temukan aplikasi.<br><span>Mulai sesuatu yang hebat.</span></h1>
+        <p>Jelajahi aplikasi dan website pilihan dalam satu tempat. 
+          tetapi aplikasi di sini belum tentu bisa di gunakan Semua.</p>
+        <a class="primary-btn" href="#katalog">Jelajahi katalog <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-tile">N<span>+</span></div><i class="spark s1">✦</i><i class="spark s2">✧</i></div>
+    </section>
+
+    <section class="section" id="katalog">
+      <div class="section-heading">
+        <div><span class="eyebrow">NEXORA LIBRARY</span><h2>Jelajahi aplikasi</h2><p>Pilih aplikasi untuk melihat informasi lengkapnya.</p></div>
+        <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari aplikasi atau website..."></label>
+      </div>
+      <div class="filters" id="kategori">
+        <button class="filter active" data-category="Semua">Semua</button>
+        <button class="filter" data-category="Windows">Windows</button>
+        <button class="filter" data-category="Android">Android</button>
+        <button class="filter" data-category="Gaming">Gaming</button>
+        <button class="filter" data-category="Editing">Editing</button>
+        <button class="filter" data-category="Website">Website</button>
+        <button class="filter" data-category="Utility">Utility</button>
+      </div>
+      <div class="app-grid" id="appGrid"></div>
+      <div class="empty-state hidden" id="emptyState">Aplikasi tidak ditemukan. Coba kata pencarian lain.</div>
+    </section>
+
+    <section class="about section" id="tentang">
+      <div><span class="eyebrow">ABOUT NEXORA</span><h2>Satu tempat untuk menemukan hal baru.</h2></div>
+      <p>NEXORA STORE adalah katalog aplikasi dan website. Informasi aplikasi ditampilkan terlebih dahulu sebelum kamu membuka tautan tujuan dan jika kamu mau yg selama 7 hari nonstop Follow Nexora official di tiktok.</p>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">N</span><span>NEXORA <small>STORE</small></span></a><span>© <span id="year"></span> NEXORA STORE</span></footer>
+  <script src="apps.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

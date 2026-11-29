@@ -1,0 +1,27 @@
+PANDUAN NEXORA STORE
+
+1. Buka folder NEXORA-STORE di Visual Studio Code.
+2. Buka apps.js untuk menambah atau mengubah aplikasi.
+3. Salin satu objek contoh di dalam APPS, lalu tempel sebelum ];.
+4. Ubah:
+   - nama: nama aplikasi / website
+   - url: tautan tujuan
+   - ikon: lokasi gambar ikon, contoh images/aplikasi.png
+   - developer: pembuat aplikasi
+   - kategori: Windows / Android / Gaming / Editing / Website / Utility
+   - versi, ukuran, deskripsi, ulasan
+5. Untuk ikon sendiri, masukkan file gambar ke folder images.
+6. Simpan, lalu upload ulang folder website ke hosting.
+
+ALUR PENGUNJUNG
+Beranda -> klik kartu aplikasi -> halaman detail/persiapan -> tombol BUKA WEBSITE / INSTALL.
+
+LOGIN
+login.html disediakan sebagai halaman formulir Gmail dan tautan (tanpa meminta password).
+Untuk menghubungkan formulir ke Google Sheets, isi GOOGLE_SHEETS_ENDPOINT di config.js dengan URL Web App Apps Script milik proyek NEXORA. Saat ini endpoint sengaja dikosongkan karena belum dibuat khusus untuk NEXORA.
+
+PENTING
+- Jangan meminta atau menyimpan password Gmail pengunjung.
+- Gunakan tautan resmi aplikasi/website.
+- Ulasan pada contoh adalah teks informasi yang ditulis pengelola, bukan rating pengguna terverifikasi.
+- Untuk menjalankan lokal, buka index.html dengan Live Server di VS Code.
